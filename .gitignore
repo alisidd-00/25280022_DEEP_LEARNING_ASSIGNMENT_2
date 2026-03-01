@@ -41,9 +41,7 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Project specific
-checkpoints/
-results/
+
 *.log
 
 
