@@ -46,6 +46,4 @@ checkpoints/
 results/
 *.log
 
-# Keep directory structure
-!checkpoints/.gitkeep
-!results/.gitkeep
+
